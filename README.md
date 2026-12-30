@@ -1,4 +1,4 @@
-# financial-news-classification
+# financial news classification
 # Классификация новостей и снижение размерности данных
 
 ## Описание проекта
